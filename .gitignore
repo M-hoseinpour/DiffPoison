@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.vscode/
+.idea/
+_incoming/
+
+data/
+checkpoints/
+checkpoints_scratch/
+runs/
+*.pt
+*.pth
+*.pkl
+*.csv
+*.json
+!configs/*.json
